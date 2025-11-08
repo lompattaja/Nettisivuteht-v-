@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mäntykuvat - Yhteystiedot</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.7; 
+            color: #1a1a1a; 
+            background: #ffffff;
+        }
+        header { 
+            background: #1a4a0e; 
+            color: #ffffff; 
+            padding: 1.25rem 1rem; 
+        }
+        nav { 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+        .logo { 
+            color: #ffffff; 
+            text-decoration: none; 
+            font-weight: 600; 
+            font-size: 1.25rem;
+        }
+        .nav-links { 
+            display: flex; 
+            list-style: none; 
+            gap: 1.5rem; 
+            margin: 0; 
+            padding: 0; 
+        }
+        .nav-links a { 
+            color: #ffffff; 
+            text-decoration: none; 
+            font-weight: 500;
+        }
+        .nav-links a:hover { 
+            text-decoration: underline;
+        }
+        .container { 
+            max-width: 800px; 
+            margin: 0 auto; 
+            padding: 3rem 1.5rem; 
+        }
+        h1 { 
+            color: #1a4a0e; 
+            margin-bottom: 1.5rem; 
+            font-size: 2.25rem;
+            font-weight: 700;
+        }
+        h3 { 
+            color: #2d5016; 
+            margin: 2rem 0 0.75rem 0; 
+            font-size: 1.5rem;
+            font-weight: 600;
+        }
+        p { 
+            margin-bottom: 1.25rem; 
+            color: #2c2c2c;
+        }
+        footer { 
+            background: #1a4a0e; 
+            color: #ffffff; 
+            text-align: center; 
+            padding: 2rem 1rem; 
+            margin-top: 3rem;
+        }
+        footer p { 
+            color: #ffffff; 
+            margin: 0;
+        }
+        @media (max-width: 600px) {
+            nav { flex-direction: column; align-items: flex-start; }
+            .nav-links { flex-direction: column; gap: 0.75rem; }
+            h1 { font-size: 1.75rem; }
+            h3 { font-size: 1.25rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Mäntykuvat</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Koti</a></li>
+                <li><a href="products.html">Kuvat</a></li>
+                <li><a href="contact.html">Yhteystiedot</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="container">
+        <h1>Yhteystiedot</h1>
+        <p>Olemme kiinnostuneita kuulemaan sinusta! Jos sinulla on kysymyksiä luontokuvauksestamme, haluat tilata kuvia tai haluat vain keskustella luonnosta, ota rohkeasti yhteyttä. Vastaamme mielellämme kaikkiin kysymyksiin ja autamme löytämään juuri sinulle sopivat luontokuvat.</p>
+        <h3>Sähköposti</h3>
+        <p>yhteystiedot@luontokuvaus.fi</p>
+        <h3>Puhelin</h3>
+        <p>+358 50 123 4567</p>
+        <h3>Osoite</h3>
+        <p>Luontokatu 123<br>00100 Helsinki</p>
+        <h3>Aukioloajat</h3>
+        <p>Maanantai - Perjantai: 9:00 - 17:00<br>Lauantai: 10:00 - 15:00<br>Sunnuntai: Suljettu</p>
+    </main>
+    <footer>
+        <p>&copy; 2024 Mäntykuvat. Kaikki oikeudet pidätetään.</p>
+    </footer>
+</body>
+</html>
